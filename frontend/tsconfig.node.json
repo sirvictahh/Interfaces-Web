@@ -1,0 +1,44 @@
+{
+  "compilerOptions": {
+    // Ativa a compilação de projeto, permitindo que seja referenciado por outros projetos
+    "composite": true,
+    // Ativa a compilação incremental
+    "incremental": true,
+    // Especifica a localização do ficheiro para armazenar informações de compilação incremental
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",
+    // Especifica a versão de destino do ECMAScript
+    "target": "ES2022",
+    // Especifica os ficheiros de biblioteca a incluir
+    "lib": ["ES2023"],
+    // Especifica o sistema de módulos
+    "module": "ESNext",
+    // Ignora a verificação de tipos dos ficheiros de declaração
+    "skipLibCheck": true,
+
+    /* Modo Bundler */
+    // Define a estratégia de resolução de módulos
+    "moduleResolution": "bundler",
+    // Permite a importação de ficheiros com a extensão .ts
+    "allowImportingTsExtensions": true,
+    // Garante que cada ficheiro é um módulo independente
+    "isolatedModules": true,
+    // Força a deteção do formato do módulo
+    "moduleDetection": "force",
+    // Gera ficheiros de declaração
+    "declaration": true,
+    // Gera apenas ficheiros de declaração, não ficheiros js
+    "emitDeclarationOnly": true,
+
+    /* Linting */
+    // Ativa todas as opções de verificação de tipos estrita
+    "strict": true,
+    // Reporta erros de variáveis locais não utilizadas
+    "noUnusedLocals": true,
+    // Reporta erros de parâmetros não utilizados
+    "noUnusedParameters": true,
+    // Impede a passagem de casos (fall-through) em instruções switch
+    "noFallthroughCasesInSwitch": true
+  },
+  // Especifica os ficheiros a incluir
+  "include": ["vite.config.ts"]
+}
